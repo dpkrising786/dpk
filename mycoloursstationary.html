@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colors Stationery | Office, Toys & Printing</title>
+    <style>
+        :root {
+            --primary: #1a2a6c;
+            --accent: #f39c12;
+            --bg: #ffffff;
+            --light-grey: #f8f9fa;
+        }
+
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; color: #333; scroll-behavior: smooth; }
+        
+        /* Navigation */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; background: white; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100; }
+        .brand { font-size: 24px; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links a { margin-left: 20px; text-decoration: none; color: #555; font-weight: 500; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 100px 5%; text-align: center; }
+        .hero h1 { font-size: 3.5rem; margin: 0; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; margin: 20px 0; }
+
+        /* Services Grid */
+        .container { padding: 60px 5%; max-width: 1200px; margin: auto; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { background: var(--light-grey); padding: 30px; border-radius: 15px; border-bottom: 5px solid var(--primary); transition: 0.3s; }
+        .card:hover { transform: translateY(-10px); background: white; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+
+        /* WhatsApp Floating Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+
+        footer { background: #222; color: white; text-align: center; padding: 40px 0; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="brand">COLORS STATIONERY</a>
+        <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="mailto:info@mycoloursstationary.in">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Your Creative Partner</h1>
+        <p>Premium Stationery | Educational Toys | High-End Printing Solutions</p>
+        <small>www.mycoloursstationary.in</small>
+    </section>
+
+    <div class="container" id="services">
+        <h2 style="text-align:center; font-size: 2.5rem;">Our Services</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Office & School Supplies</h3>
+                <p>Everything from specialized notebooks and branded pens to essential office organizers.</p>
+            </div>
+            <div class="card">
+                <h3>Toys & Learning</h3>
+                <p>A curated selection of educational toys and games designed to inspire young minds.</p>
+            </div>
+            <div class="card">
+                <h3>Professional Printing</h3>
+                <p>High-quality digital printing, document formatting, and custom business signage.</p>
+            </div>
+        </div>
+    </div>
+
+    <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank">
+        Chat with Us on WhatsApp
+    </a>
+
+    <footer>
+        <p>&copy; 2026 Colors Stationery Shop</p>
+        <p>Visit us for all your creative and professional needs.</p>
+    </footer>
+
+</body>
+</html>
